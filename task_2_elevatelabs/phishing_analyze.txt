@@ -1,0 +1,46 @@
+PHISHING EMAIL ANALYSIS REPORT
+
+Email Analyzed:
+A fake Netflix billing notification claiming the user’s account will be suspended.
+
+1. Sender Analysis
+The email appears to come from “Netflix Support <alerts@netfIix-billing.com>”, but this address is not genuine. The attacker used a capital “I” instead of a lowercase “l” in the word “netflix” to make the domain look real. This small change is a common trick used in phishing to fool users who do not look closely at the sender’s address.
+
+2. Subject Line
+The subject says, “Your Netflix account will be suspended today.” This is written to create fear and urgency so that the user reacts without thinking. Using panic and urgency is a common technique in phishing emails.
+
+3. Body Content Analysis
+The message contains several suspicious signs:
+- It uses a general greeting like “Dear User” instead of the person’s real name.
+- It claims that the latest payment failed.
+- It threatens that the account will be suspended within 12 hours.
+- It asks the user to click a link to update billing information.
+- The link (https://netflix-update-account-confirmation.com/login) does not belong to Netflix.
+
+These points show that the email is trying to pressure the user into clicking the link.
+
+4. Link Analysis
+Although the link looks like it is related to Netflix, the domain is completely different from the official “netflix.com”. This indicates that the link probably leads to a fake website designed to steal the user’s login or payment details.
+
+5. Header Analysis (Using MXToolbox)
+The header check revealed:
+- SPF: FAIL
+- DKIM: FAIL
+- DMARC: FAIL
+- Authentication-Results: fail
+- The Return-Path address is unrelated to Netflix
+- The sending server is mail-billing-alerts923.com, which is not owned by Netflix
+
+These results clearly show that the email is spoofed and did not come from the real Netflix service.
+
+6. Key Phishing Indicators
+- Fake sender domain
+- Urgent and threatening message
+- Suspicious, non-Netflix link
+- Generic greeting
+- Authentication failures in the header
+- Look-alike domain created using typosquatting
+- Request for sensitive billing information
+
+7. Conclusion
+This is a phishing email created to steal login and payment information. It uses a fake domain, urgent language, and a misleading link to trick the user. The email should be deleted immediately, and no information should be entered on the linked website.

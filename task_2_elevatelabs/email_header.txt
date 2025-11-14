@@ -1,0 +1,9 @@
+Received: from mail-billing-alerts923.com (185.233.19.42)
+From: Netflix Support <alerts@netfIix-billing.com>
+Reply-To: billing-alerts-support@outlook.com
+Return-Path: billing-alerts-support@outlook.com
+Subject: Your Netflix account will be suspended today
+SPF: FAIL
+DKIM: FAIL
+DMARC: FAIL
+Authentication-Results: fail

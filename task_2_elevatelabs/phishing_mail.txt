@@ -1,0 +1,14 @@
+From: Netflix Support <alerts@netfIix-billing.com>
+Subject: Your Netflix account will be suspended today
+
+Dear User,
+
+We were unable to process your recent payment. Your Netflix membership will be suspended within 12 hours unless you update your billing information.
+
+Please verify your payment details immediately:
+https://netflix-update-account-confirmation.com/login
+
+Failure to do so may result in permanent account closure.
+
+Thank you,
+Netflix Billing Team
